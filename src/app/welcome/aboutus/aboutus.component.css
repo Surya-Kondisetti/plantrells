@@ -1,0 +1,55 @@
+section {
+  display: flex;
+   margin: 10% 15%;
+}
+section img{
+  object-fit: contain;
+  max-width: 100%;
+  margin:0px 40px;
+  border-radius: 30px;
+}
+
+.aboutus-desc{
+  padding-left: 15%;
+  padding-top: 80px;
+}
+
+.aboutus-desc h1{
+  font-size: 3rem;
+  font-family: "Montserrat", serif;
+  font-weight: 600;
+}
+.aboutus-desc p{
+  font-size: 0.8rem;
+  max-width: 70%;
+  padding: 5px 0px;
+  font-family: "Montserrat", serif;
+  color: #21360A;
+}
+
+button{
+  background-color: #9CBE51;
+  color: #111;
+  font-family: "Montserrat", serif;
+  border-radius: 40px;
+  border: none;
+  padding: 10px 20px;
+  font-weight: 500;
+}
+
+
+@media (max-width:768px) {
+
+  section{
+    display: block;
+
+  }
+  .aboutus-desc{
+    text-align: center;
+    padding-left: 0%;
+    padding: 21% 0px;
+  }
+  .aboutus-desc p{
+    max-width: 100%;
+  }
+}

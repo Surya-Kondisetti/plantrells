@@ -1,0 +1,24 @@
+<section>
+  <h1>Happy customers with their plants</h1>
+  <p>Plants have always served as an ornament for humans, but they have acquired a new meaning in recent years.</p>
+
+  <div class="feedback">
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+      <div class="col" *ngFor="let i of details">
+        <div class="card">
+          <img src="{{ i.src }}" alt="{{ i.alt }}">
+          <div class="details">
+            <h1>{{ i.title }}</h1>
+            <p>{{ i.desc }}</p>
+            <div class="rating">
+              <img src="../../../assets/cards/starts.png" alt="logo">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+
+</section>

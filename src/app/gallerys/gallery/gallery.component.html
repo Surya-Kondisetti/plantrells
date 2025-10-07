@@ -1,0 +1,16 @@
+<section>
+  <div class="gallery-section">
+    <h1>Our Gallery</h1>
+  </div>
+  <div class="gallery-next">
+    <p><span>1</span>/5</p>
+    <i class="fa-solid fa-arrow-left"></i>
+    <i class="fa-solid fa-arrow-right"></i>
+  </div>
+</section>
+<div class="gallery-images">
+  <div class="gallery-card" *ngFor="let card of cards">
+    <img [src]="card.src" [alt]="card.alt">
+    <div class="gallery-card-text">{{ card.title }}</div>
+  </div>
+</div>

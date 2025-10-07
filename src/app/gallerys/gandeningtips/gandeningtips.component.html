@@ -1,0 +1,14 @@
+<section>
+  <h1>Gardening Tips</h1>
+  <p>Stay updated with articles on techniques and trends</p>
+  <div class="row row-cols-1 row-cols-md-3 g-4">
+    <div class="col" *ngFor="let i of cards">
+      <div class="card">
+      <img src="{{ i.src }}" alt="{{ i.alt }}">
+      <h2>{{ i.title }}</h2>
+      <h3>{{ i.desc }}</h3>
+      <a href="">{{ i.archor }}</a>
+      </div>
+    </div>
+  </div>
+</section>

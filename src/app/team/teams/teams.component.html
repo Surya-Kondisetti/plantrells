@@ -1,0 +1,21 @@
+<section>
+  <h1>Ours Team with their plants</h1>
+  <p>Plants have always been a source of beauty and inspiration, but for our team, they symbolize growth, collaboration,
+    and a fresh perspective in recent years.</p>
+  <div class="feedback">
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+      <div class="col" *ngFor="let i of details">
+        <div class="card">
+          <img src="{{ i.src }}" alt="{{ i.alt }}">
+          <div class="details">
+            <h1>{{ i.title }}</h1>
+            <p>{{ i.desc }}</p>
+            <div class="rating">
+              <p class="description">{{ i.specialist }}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

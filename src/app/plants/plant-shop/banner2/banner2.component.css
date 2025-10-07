@@ -1,0 +1,59 @@
+.plant-experience-container {
+  display: flex;
+  flex-direction: column;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 70%;
+  margin: auto;
+  text-align: center;
+  overflow: hidden;
+  position: relative;
+  height: 53vh;
+  margin-top: 10%;
+  align-items: center;
+}
+
+.foliage {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 400px;
+  background-image: url(../../../../assets/banners/banner2.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.content{
+  z-index: 1;
+  max-width: 70%;
+  padding: 3% 0%;
+}
+.content h1{
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-family: "Montserrat", serif;
+}
+.content p{
+  font-size: 0.8rem;
+  font-family: "Montserrat", serif;
+}
+
+@media (max-width:768px) {
+  .plant-experience-container{
+    max-width: 93%;
+    margin-top: 30%;
+    height: 25vh;
+  }
+  .foliage{
+    height: 100%;
+  }
+  .content p{
+    font-size: 0.5rem;
+  }
+  .content h1{
+    font-size: 0.8rem;
+  }
+}

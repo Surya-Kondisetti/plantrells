@@ -1,0 +1,116 @@
+/* General Styling */
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f8fdf5;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+.contact-content {
+  flex: 2;
+  padding: 4% 0% 4% 10%;
+}
+
+.contact-content h2 {
+  font-size: 2.8rem;
+  max-width: 60%;
+  font-weight: bold;
+  color: #0C141D;
+  margin-bottom: 1rem;
+  font-family: "Montserrat", serif;
+}
+
+.contact-content p {
+  font-size: 0.8rem;
+  color: #666;
+  margin-bottom: 1rem;
+  font-family: "Montserrat", serif;
+}
+
+.contact-actions {
+  margin-top: 1rem;
+}
+
+.contact-actions button {
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-right: 1rem;
+  transition: background-color 0.3s;
+}
+
+.whatsapp-btn {
+  background-color: #9CBE51;
+  color: white;
+}
+
+.whatsapp-btn:hover {
+  background-color: #218838;
+}
+
+.call-btn {
+  background-color: #9CBE51;
+  color: white;
+}
+
+.call-btn:hover {
+  background-color: #218838;
+}
+
+.contact-number {
+  margin-top: 1rem;
+  font-size: 2.5rem;
+  font-family: "Montserrat", serif;
+  color: #000000;
+  font-weight: 600;
+}
+
+.contact-us-button {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle-btn {
+  background-color: #9CBE51;
+  color: white;
+  border: none;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  font-size: 1.1rem;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+.circle-btn:hover {
+  background-color: #218838;
+  transform: scale(1.1);
+}
+
+
+@media (max-width:768px) {
+
+  .contact-container {
+    display: block;
+  }
+  .contact-container h2{
+     max-width: 100%;
+     font-size: 1.6rem;
+  }
+  .contact-actions{
+    text-align: center;
+  }
+  .contact-content p{
+    text-align: center;
+  }
+
+}

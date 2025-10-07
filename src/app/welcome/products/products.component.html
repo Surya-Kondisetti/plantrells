@@ -1,0 +1,35 @@
+<div class="products-container">
+  <h1 class="title">Week’s Vibrant</h1>
+  <nav class="categories">
+    <ul>
+      <li
+        *ngFor="let category of categories"
+        (click)="selectCategory(category)"
+        [class.active]="category === selectedCategory"
+      >
+        {{ category }}
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Slider Container -->
+  <div class="slider">
+    <div class="slide" *ngFor="let slide of paginatedPlants; let i = index" [class.active]="i === currentSlide">
+      <div class="plant-list">
+        <div class="plant-card" *ngFor="let plant of slide">
+          <img [src]="plant.image" alt="{{ plant.name }}">
+          <h3>{{ plant.name }}</h3>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pagination Dots -->
+  <div class="dots">
+    <span
+      *ngFor="let slide of paginatedPlants; let i = index"
+      (click)="goToSlide(i)"
+      [class.active]="i === currentSlide"
+    ></span>
+  </div>
+</div>

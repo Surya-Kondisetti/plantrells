@@ -1,0 +1,76 @@
+<div class="plant-shop-container">
+
+  <aside class="filter-sidebar">
+
+    <div class="filter-section">
+      <h4 (click)="togglePriceFilter()" class="filter-title">
+        Price <span>{{ priceFilterVisible ? '▲' : '▼' }}</span>
+      </h4>
+      <div *ngIf="priceFilterVisible" class="dropdown-content">
+        <input type="range" min="0" max="100" [(ngModel)]="priceRange" class="accent"/>
+        <p>Max: ${{ priceRange }}</p>
+      </div>
+    </div>
+
+
+    <div class="filter-section">
+      <h4 (click)="toggleTypeFilter()" class="filter-title">
+        Types <span>{{ typeFilterVisible ? '▲' : '▼' }}</span>
+      </h4>
+      <div *ngIf="typeFilterVisible" class="dropdown-content">
+        <div *ngFor="let type of types">
+          <label>
+            <input type="checkbox" [(ngModel)]="selectedTypes[type]" /> {{ type }}
+          </label>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Header -->
+
+      <div class="details">
+        <h1>Get your plant</h1>
+        <input type="text" placeholder="Search Plants" [(ngModel)]="searchQuery" />
+
+     </div>
+    <div class="header">
+
+      <div class="categories">
+        <button
+          *ngFor="let category of categories"
+          [class.active]="selectedCategory === category"
+          (click)="filterByCategory(category)"
+        >
+          {{ category }}
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Product Grid -->
+    <div class="product-grid">
+      <div class="product-card" *ngFor="let plant of filteredPlants" (click)="openWhatsAppPopup(plant)">
+        <img [src]="plant.image" alt="{{ plant.name }}" />
+        <div class="plant-details">
+          <p class="plant-name">{{ plant.name }}</p>
+          <!-- <p class="plant-price">${{ plant.price }}</p> -->
+          <p class="plant-category">{{ plant.category }}</p>
+          <p class="plant-city">{{ plant.city }}</p>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<!-- Modal for WhatsApp Number Input -->
+<div class="modal" *ngIf="whatsAppModalVisible">
+  <div class="modal-content">
+    <h2>Enter WhatsApp Number</h2>
+    <input type="text" [(ngModel)]="whatsAppNumber" placeholder="WhatsApp Number" />
+    <button (click)="sendPDFToWhatsApp()">Send</button>
+    <button (click)="closeWhatsAppPopup()">Close</button>
+  </div>
+</div>

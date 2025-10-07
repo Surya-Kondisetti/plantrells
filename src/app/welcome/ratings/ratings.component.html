@@ -1,0 +1,39 @@
+<div class="hero-section">
+  <div class="hero-content">
+    <h1>Expert Care for Thriving Plants</h1>
+    <p>
+      But I Must Explain To You How All This Mistaken Idea Of Denouncing Pleasure
+      And Praising Pain Was Born And I Will Give You A Complete
+    </p>
+    <div class="video-play-button" (click)="playVideo()">
+      <i class="play-icon">▶</i>
+    </div>
+  </div>
+</div>
+
+<div class="video-container" *ngIf="isVideoVisible">
+  <button class="close-btn" (click)="closeVideo()">X</button>
+  <video controls autoplay>
+    <source src="../../../assets/gallery/video.mp4" type="video/mp4" />
+    Your browser does not support the video tag.
+  </video>
+</div>
+
+<section>
+  <div class="rating">
+    <h1>10 +</h1>
+    <p>Catogories of plants</p>
+  </div>
+  <div class="rating">
+    <h1>120 +</h1>
+    <p>Outlets</p>
+  </div>
+  <div class="rating">
+    <h1>500 K</h1>
+    <p>Plants delivered till date</p>
+  </div>
+  <div class="rating">
+    <h1>1.2 K</h1>
+    <p>Commercial projects</p>
+  </div>
+</section>

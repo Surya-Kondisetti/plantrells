@@ -1,0 +1,46 @@
+section {
+  background-image: url(../../../assets/banners/banner5.jpg);
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  background-attachment: fixed;
+}
+
+.details {
+  padding: 18% 10%;
+}
+
+.details h1 {
+  font-size: 4rem;
+  color: #111;
+  font-weight: 700;
+  font-family: "Montserrat", serif;
+}
+
+.details p {
+  font-family: "Montserrat", serif;
+  max-width: 48%;
+  text-align: start;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #666;
+}
+
+
+@media screen and (max-width: 768px) {
+  section {
+    height: 100%;
+    background-attachment: scroll;
+    background-size: contain;
+    margin-top: 2%;
+
+  }
+  section .details h1{
+    font-size: 0.9rem;
+  }
+  section .details p{
+    font-size: 0.8rem;
+    max-width: 40%;
+  }
+}

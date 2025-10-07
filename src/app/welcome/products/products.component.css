@@ -1,0 +1,186 @@
+.products-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #032212;
+  color: white;
+  padding: 20px;
+}
+
+.title{
+  margin-left: -48%;
+  font-family: "Montserrat", serif;
+  font-weight: 500;
+  padding: 40px 0px;
+  font-size: 2.5rem;
+}
+
+h3{
+  font-size: 1rem;
+  text-align: start;
+  padding: 20px 0px;
+}
+.categories ul {
+  display: flex;
+  gap: 60px;
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.categories li {
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.categories li.active {
+  color: #ffffff;
+  border-bottom: 2px solid #ffffff;
+}
+
+.categories li:hover {
+  color: #90ee90;
+}
+
+.slider {
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+  overflow: hidden;
+  margin: 3% 20%;
+}
+
+.slide {
+  display: none;
+}
+
+.slide.active {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.plant-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  width: 100%;
+}
+
+.plant-card {
+  text-align: center;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.plant-card img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.dots {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.dots span {
+  width: 8px;
+  height: 8px;
+  background-color: #616161;
+  border-radius: 50%;
+  cursor: pointer;
+  margin: 60px 0px;
+  transition: background-color 0.3s ease;
+}
+
+.dots span.active {
+  background-color: #ffffff;
+}
+
+.dots span:hover {
+  background-color: #90ee90;
+}
+@media screen and (max-width: 1200px) {
+  .products-container{
+    margin: 40px 0px;
+  }
+  .categories ul {
+    gap: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .slider {
+    margin: 3% 10%;
+  }
+
+  .plant-list {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .title {
+    font-size: 2rem;
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .categories ul {
+    gap: 20px;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .slider {
+    margin: 3% 5%;
+  }
+
+  .plant-list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .dots span {
+    width: 6px;
+    height: 6px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .title {
+    font-size: 2.5rem;
+    padding: 20px 0;
+  }
+
+  .categories ul {
+    gap: 10px;
+  }
+  .categories ul li{
+    padding: 5px 0px;
+  }
+
+  .slider {
+    margin: 3% 2%;
+  }
+
+  .plant-list {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  h3 {
+    font-size: 1.2rem;
+    text-align: center;
+  }
+
+  .dots span {
+    width: 5px;
+    height: 5px;
+    margin: 40px 0;
+  }
+}

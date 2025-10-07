@@ -1,0 +1,40 @@
+.banner {
+
+  background-image: url(../../../assets/banners/banner3.png);
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  max-width: 100%;
+  background-attachment: fixed;
+  height: 100vh;
+}
+
+
+h1{
+  color:#032212;
+  font-family: "Montserrat", serif;
+  padding: 13% 10% 0% 32%;
+  max-width: 75%;
+  font-size: 2rem;
+  text-align: center;
+  background-attachment: fixed;
+
+}
+
+@media (max-width:768px) {
+
+  .banner {
+    background-attachment: scroll;
+    background-size: contain;
+    margin-top: 15%;
+    background-position: center top;
+    height: 32vh;
+
+  }
+  .banner h1{
+    padding: 17% 0% 0% 0%;
+    max-width: 100%;
+    font-size: 0.5rem;
+  }
+}
+
